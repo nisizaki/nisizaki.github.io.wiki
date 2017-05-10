@@ -11,3 +11,6 @@ Aincrad
 FairyDance
 PhantomBullet
 MothersRosario
+というtheoryをインポートするとすると、
+    imports Aincrad FairyDance PhantomBullet MothersRosario
+と書けばよい。
