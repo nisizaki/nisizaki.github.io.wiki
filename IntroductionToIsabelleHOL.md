@@ -18,4 +18,10 @@ MothersRosario
 
      imports Aincrad FairyDance PhantomBullet MothersRosario
 
-と書けばよい。
+と書けばよい。全体としては次のようになる。
+
+     theory OrdinalScale
+     imports Aincrad FairyDance PhantomBullet MothersRosario
+     begin
+        宣言とか定義とか証明
+     end
