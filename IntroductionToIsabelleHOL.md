@@ -4,7 +4,10 @@
 インストールディレクトリ/doc/tutorial.pdf
 
 ## 証明ファイル
-まず、theoryの名前を決める。ToyThoeryとか。ここではOrdinalScaleとしてみる。
+まず、theoryの名前を決める。ToyThoeryとか。ここではOrdinalScaleとしてみる。その場合は
+
+     theory OrdinalScale
+
 * ファイル名の拡張子はthyで、ファイル名の本体部分は、theory名と一致させる。ここではOrdinalScale.thyということになる。
 * インポートするtheoryがあれば、それをimportsから始まる行に記述する。
 Aincrad
